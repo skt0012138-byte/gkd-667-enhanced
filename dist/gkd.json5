@@ -1,7 +1,7 @@
 {
   "id": 667001,
   "name": "GKD 667 增强版",
-  "version": 656,
+  "version": 657,
   "author": "GKD 667 Enhanced",
   "supportUri": "https://github.com/Lin-arm/GKD_subscription/issues/new/choose",
   "categories": [
@@ -25419,7 +25419,7 @@
               ],
               "matches": [
                 "[id=\"android:id/content\"][height>prev.height.plus(100)] >n [id=\"android:id/content\"][height>500]",
-                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"])"
+                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"][visibleToUser=true])"
               ],
               "snapshotUrls": [
                 "https://i.gkd.li/i/35147917",
